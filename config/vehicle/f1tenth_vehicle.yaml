@@ -1,0 +1,26 @@
+vehicle:
+  width_m: 0.296         # approx F1TENTH (Slash) width
+  wheelbase_m: 0.245     # approx wheelbase
+  delta_max_deg: 30.0    # max steering angle (deg)
+
+safety:
+  boundary_margin_m: 0.015   # 약간 줄임 (안전 마진 유지)
+
+dynamics:
+  mu: 0.8                # ⬆️ 좋은 타이어 + 깨끗한 실내 트랙
+  g: 9.81
+  a_acc_max: 4.0         # ⬆️ 전기 모터 현실적 범위
+  a_brake_max: 7.0       # ⬆️ 현실적 브레이킹
+  v_global_max: 12.0     # F1TENTH 안전 범위
+
+profile:
+  use_friction_ellipse: true
+  v_min: 0.3
+  eps_kappa: 1.0e-6
+
+solver:
+  n_points: 600
+  maxiter: 120
+  ftol: 1.0e-4
+  lam_smooth: 1.5e-3     # ⬇️ 약간 줄여서 라인 개선
+  print_every: 5
