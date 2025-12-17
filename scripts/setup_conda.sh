@@ -31,3 +31,4 @@ echo "To activate: conda activate ${ENV_NAME}"
 echo "To run:      cd ${PROJECT_ROOT} && bash scripts/run_compare.sh"
 
 
+

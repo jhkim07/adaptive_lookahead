@@ -318,7 +318,30 @@ solver:
 
 ---
 
+## 📚 참고 문헌
+
+이 프로젝트는 다음 논문을 기반으로 구현되었습니다:
+
+**Adaptive Lookahead Pure-Pursuit for Autonomous Racing**
+
+> Varundev Sukhil and Madhur Behl, "Adaptive Lookahead Pure-Pursuit for Autonomous Racing," arXiv preprint arXiv:2111.08873, 2021.
+
+- 📄 **논문**: [arXiv:2111.08873](https://arxiv.org/abs/2111.08873)
+
+```bibtex
+@misc{sukhil2021adaptivelookaheadpurepursuitautonomous,
+      title={Adaptive Lookahead Pure-Pursuit for Autonomous Racing}, 
+      author={Varundev Sukhil and Madhur Behl},
+      year={2021},
+      eprint={2111.08873},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2111.08873}, 
+}
+```
+
+---
+
 ## 📝 라이선스
 
 MIT License
-# adaptive_lookahead
